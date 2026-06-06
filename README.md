@@ -5,8 +5,6 @@ I turn messy, siloed data into reliable systems and actionable insights across E
 Over my career in data roles spanning K-12 education, early childhood nonprofits, and legal information services, I’ve built and maintained ETL pipelines, developed SQL-based reporting and ad hoc analyses, and worked closely with stakeholders to translate operational questions into data-driven answers. At Tulsa Public Schools, that has meant managing data quality and integrations across a district of 70+ schools, supporting compliance, enrollment reporting, and process automation.
 
 My technical toolkit includes SQL (Oracle, SQL Server), Power BI, and Clover DX, with hands-on experience in Python, dbt, and Snowflake through both graduate coursework and self-directed learning. I hold a Microsoft Power BI Data Analyst Associate certification (PL-300) and am completing an MS in Business Analytics and Data Science at Oklahoma State University (expected December 2026), where my coursework spans machine learning, predictive modeling, and modern data architecture.
-
-I’m drawn to roles where clean pipelines and well-designed reporting actually change how an organization makes decisions — not just roles where data sits in a dashboard no one opens.
 <!--
 Andrew Neil
 Hi there. I’m a results-driven software engineer building reliable, maintainable applications and tools. I use this profile to showcase my work and make it easy for hiring managers and collaborators to find my best projects.
